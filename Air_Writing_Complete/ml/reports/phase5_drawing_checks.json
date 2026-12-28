@@ -1,0 +1,31 @@
+{
+  "drawings": [
+    {
+      "kind": "simulated landmarks with actual rendered canvas and CNN",
+      "expected": "1",
+      "display": "Recognized\n\nRecognized Character\n\nl\n\nConfidence: 53.1%\n\nModel probability, not guaranteed correctness.\n\nTop 3: l 53.1% \u00b7 1 36.6% \u00b7 I 8.6%\n\nCompletion pause\nseconds"
+    },
+    {
+      "kind": "simulated landmarks with actual rendered canvas and CNN",
+      "expected": "1",
+      "display": "Recognized\n\nRecognized Character\n\nl\n\nConfidence: 53.0%\n\nModel probability, not guaranteed correctness.\n\nTop 3: l 53.0% \u00b7 1 36.6% \u00b7 I 8.6%\n\nCompletion pause\nseconds"
+    }
+  ],
+  "trackingFrameMs": [
+    633.3999999999069,
+    557.7999999998137,
+    481.30000000004657,
+    526.3999999999069,
+    597.5999999998603,
+    570.3999999999069,
+    631.6999999999534,
+    704.8999999999069,
+    628.6999999999534,
+    623.8000000000466,
+    616.1999999999534,
+    649.3999999999069,
+    647.6999999999534
+  ],
+  "trackingInput": "simulated camera without real hands; software GPU",
+  "notRealWorldAccuracy": true
+}

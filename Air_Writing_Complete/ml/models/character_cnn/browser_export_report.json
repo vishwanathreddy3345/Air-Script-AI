@@ -1,0 +1,11 @@
+{
+  "source_weights_sha256": "0f3cc6cd951051f72b45d478a9e391a8d823cc29f23031d8bc43b3048274a247",
+  "onnx_sha256": "383f7773e5badf7d12ac644124e4a40af80695de639e95b00fbcfb245fddb7da",
+  "opset": 17,
+  "input": "float32 [1,1,28,28], white ink on black, 0..1, upright",
+  "output": "62 logits in official Phase 3 class order",
+  "parity_cases": 64,
+  "max_absolute_logit_error": 9.5367431640625e-06,
+  "top1_matches": 64,
+  "note": "Numerical parity checks, not handwriting or air-writing accuracy."
+}

@@ -1,0 +1,46 @@
+{
+  "model": "CharacterCNN",
+  "framework": "PyTorch 2.15.0+cpu",
+  "input": "float32 [N,1,28,28], white ink on black, values 0..1, upright",
+  "output": "62 logits -> softmax",
+  "params": 838174,
+  "best_epoch": 24,
+  "best_val_loss": 0.35939313768564546,
+  "epochs_run": 24,
+  "training_seconds": 9214,
+  "seed": 42,
+  "config": {
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "max_epochs": 24,
+    "samples_per_epoch": 217000,
+    "early_stop_patience": 4,
+    "lr_plateau_patience": 1,
+    "lr_factor": 0.3,
+    "optimizer": "Adam",
+    "loss": "cross-entropy",
+    "augmentation": {
+      "rotation_deg": 10,
+      "translate_px": 2,
+      "scale": [
+        0.9,
+        1.1
+      ],
+      "brightness": 0.15,
+      "contrast": [
+        0.85,
+        1.15
+      ]
+    }
+  },
+  "dataset": {
+    "manifest_created": "2026-11-12T06:44:44.051451+00:00",
+    "source_sha256": "fb9bb67e33772a9cc0b895e4ecf36d2cf35be8b709693c3564cea2a019fcda8e",
+    "splits": {
+      "train": 651377,
+      "validation": 81422,
+      "test": 81456
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# ML packages used in the Phase 5 Linux verification environment.
+numpy==2.4.3
+Pillow==12.1.1
+torch==2.15.0
+matplotlib==3.11.1
+onnx==1.23.2
+onnxruntime==1.20.1

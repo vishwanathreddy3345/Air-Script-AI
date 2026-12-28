@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "asset_id": "619295c9-84a5-4d9d-ad36-9bbb33a71cd5",
+  "project_id": "b46db2f5-3fa5-4d43-a384-52b0cabdea5b",
+  "url": "/__l5e/assets-v1/619295c9-84a5-4d9d-ad36-9bbb33a71cd5/character_cnn.onnx",
+  "r2_key": "a/v1/b46db2f5-3fa5-4d43-a384-52b0cabdea5b/619295c9-84a5-4d9d-ad36-9bbb33a71cd5/character_cnn.onnx",
+  "original_filename": "character_cnn.onnx",
+  "size": 3357043,
+  "content_type": "application/octet-stream",
+  "created_at": "2026-11-12T12:12:36Z"
+}
